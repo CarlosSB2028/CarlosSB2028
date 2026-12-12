@@ -30,6 +30,7 @@ All are team or school projects from Epitech. Each README says who did what, and
 | [Raytracer](https://github.com/CarlosSB2028/Raytracer) | C++17 raytracer with plugin-based primitives and lights (team of 4) | Plane, cylinder, cone and disk primitives, primitive groups, flat and mirror materials, 4×4 matrix transformations, scene parsing |
 | [Panoramix](https://github.com/CarlosSB2028/Panoramix) | Multithreaded simulation in C with pthreads, a mutex and semaphores — 20/20 | Solo |
 | [Image Compressor](https://github.com/CarlosSB2028/ImageCompressor) | K-means colour quantisation in Haskell (team of 2) | K-means clustering, pixel processing, CLI error handling, CI workflow |
+| [Popeye](https://github.com/CarlosSB2028/Popeye) | Multi-service voting app orchestrated with Docker Compose (Flask, Redis, Java worker, PostgreSQL, Node) | Solo: Dockerfiles and Compose file (the school-provided app code is replaced by stand-ins) |
 
 ## Languages
 
