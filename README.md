@@ -24,7 +24,7 @@ All are team or school projects from Epitech. Each README says who did what, and
 
 | Project | What it is | My part |
 |---|---|---|
-| [AREA](https://github.com/SamTess/AREA_Mobile) | Automation platform (IFTTT-like), OAuth2, 6 services — final defense 58/60 | React Native mobile client |
+| [AREA](https://github.com/CarlosSB2028/AREA) | Automation platform (IFTTT-like), OAuth2, 6 services — final defense 58/60 | React Native mobile client |
 | [JEB](https://github.com/CarlosSB2028/JEB) | Startup catalogue with admin back office and founder area (NestJS, TypeScript) | Repo setup, CI/CD, Docker, authentication (JWT), integration of PRs |
 | [Bernstein](https://github.com/CarlosSB2028/Bernstein) | Voting app deployed on Kubernetes with Traefik, cAdvisor, Prometheus/Grafana | Postgres, poll, cAdvisor, ingress fixes, monitoring bonus |
 | [Raytracer](https://github.com/CarlosSB2028/Raytracer) | C++17 raytracer with plugin-based primitives and lights (team of 4) | Plane, cylinder, cone and disk primitives, primitive groups, flat and mirror materials, 4×4 matrix transformations, scene parsing |
